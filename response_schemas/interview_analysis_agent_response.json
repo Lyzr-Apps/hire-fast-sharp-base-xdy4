@@ -1,0 +1,66 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a215b7d73f4cc1b1e32a01",
+  "description": "Analyzes interview notes, transcripts, and feedback to compile structured, unbiased evaluation reports with hire/no-hire recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role": "string",
+    "competency_scores": {
+      "technical_expertise": "number",
+      "problem_solving": "number",
+      "communication": "number",
+      "teamwork": "number",
+      "leadership": "number",
+      "cultural_alignment": "number"
+    },
+    "overall_score": "number",
+    "strengths": [
+      "string"
+    ],
+    "concerns": [
+      "string"
+    ],
+    "key_examples": [
+      {
+        "competency": "string",
+        "observation": "string",
+        "rating": "string"
+      }
+    ],
+    "recommendation": "string",
+    "recommendation_reasoning": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "competency_scores": {
+      "technical_expertise": 0,
+      "problem_solving": 0,
+      "communication": 0,
+      "teamwork": 0,
+      "leadership": 0,
+      "cultural_alignment": 0
+    },
+    "overall_score": 0,
+    "strengths": [
+      "sample string"
+    ],
+    "concerns": [
+      "sample string"
+    ],
+    "key_examples": [
+      {
+        "competency": "sample string",
+        "observation": "sample string",
+        "rating": "sample string"
+      }
+    ],
+    "recommendation": "sample string",
+    "recommendation_reasoning": "sample string",
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a215b627b2efe3a887db08",
+  "description": "Performs semantic matching and AI-powered ranking of sourced candidates against job requirements. Produces compatibility scores, skill gap analysis, and a ranked shortlist.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "name": "string",
+        "rank": "number",
+        "overall_score": "number",
+        "category_scores": {
+          "technical_skills": "number",
+          "experience_level": "number",
+          "culture_fit": "number",
+          "education": "number",
+          "leadership": "number"
+        },
+        "matching_skills": [
+          "string"
+        ],
+        "missing_skills": [
+          "string"
+        ],
+        "strengths": [
+          "string"
+        ],
+        "concerns": [
+          "string"
+        ],
+        "justification": "string"
+      }
+    ],
+    "total_evaluated": "number",
+    "recommendation_summary": "string"
+  },
+  "example_response": {
+    "ranked_candidates": [
+      {
+        "name": "sample string",
+        "rank": 0,
+        "overall_score": 0,
+        "category_scores": {
+          "technical_skills": 0,
+          "experience_level": 0,
+          "culture_fit": 0,
+          "education": 0,
+          "leadership": 0
+        },
+        "matching_skills": [
+          "sample string"
+        ],
+        "missing_skills": [
+          "sample string"
+        ],
+        "strengths": [
+          "sample string"
+        ],
+        "concerns": [
+          "sample string"
+        ],
+        "justification": "sample string"
+      }
+    ],
+    "total_evaluated": 0,
+    "recommendation_summary": "sample string"
+  }
+}

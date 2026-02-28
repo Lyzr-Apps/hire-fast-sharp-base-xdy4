@@ -1,0 +1,64 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a215b7a88179f302efa0b8",
+  "description": "Generates data-informed offer recommendations by analyzing role budgets, market benchmarks, candidate expectations, and internal pay equity.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role": "string",
+    "recommended_offer": {
+      "base_salary": "number",
+      "bonus_percentage": "number",
+      "equity_value": "number",
+      "benefits_value": "number",
+      "total_compensation": "number"
+    },
+    "market_benchmarks": {
+      "p25": "number",
+      "p50": "number",
+      "p75": "number",
+      "p90": "number",
+      "data_source": "string"
+    },
+    "negotiation_range": {
+      "minimum": "number",
+      "target": "number",
+      "maximum": "number"
+    },
+    "talking_points": [
+      "string"
+    ],
+    "risk_assessment": "string",
+    "justification": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "recommended_offer": {
+      "base_salary": 0,
+      "bonus_percentage": 0,
+      "equity_value": 0,
+      "benefits_value": 0,
+      "total_compensation": 0
+    },
+    "market_benchmarks": {
+      "p25": 0,
+      "p50": 0,
+      "p75": 0,
+      "p90": 0,
+      "data_source": "sample string"
+    },
+    "negotiation_range": {
+      "minimum": 0,
+      "target": 0,
+      "maximum": 0
+    },
+    "talking_points": [
+      "sample string"
+    ],
+    "risk_assessment": "sample string",
+    "justification": "sample string"
+  }
+}

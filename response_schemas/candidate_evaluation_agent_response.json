@@ -1,0 +1,56 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "69a215b6af40701c5b151fe9",
+  "description": "Conducts AI-driven screening assessments by generating role-specific evaluation questions, analyzing candidate responses, and producing suitability scores.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "candidate_name": "string",
+    "role": "string",
+    "competency_scores": {
+      "technical_proficiency": "number",
+      "problem_solving": "number",
+      "communication": "number",
+      "culture_fit": "number",
+      "domain_knowledge": "number"
+    },
+    "overall_score": "number",
+    "screening_questions": [
+      "string"
+    ],
+    "assessment_notes": [
+      {
+        "competency": "string",
+        "score": "number",
+        "notes": "string"
+      }
+    ],
+    "recommendation": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "candidate_name": "sample string",
+    "role": "sample string",
+    "competency_scores": {
+      "technical_proficiency": 0,
+      "problem_solving": 0,
+      "communication": 0,
+      "culture_fit": 0,
+      "domain_knowledge": 0
+    },
+    "overall_score": 0,
+    "screening_questions": [
+      "sample string"
+    ],
+    "assessment_notes": [
+      {
+        "competency": "sample string",
+        "score": 0,
+        "notes": "sample string"
+      }
+    ],
+    "recommendation": "sample string",
+    "summary": "sample string"
+  }
+}

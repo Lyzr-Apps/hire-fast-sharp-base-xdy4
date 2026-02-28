@@ -1,0 +1,66 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a215d523280dbe334115a2",
+  "description": "Automates interview scheduling by checking calendar availability, proposing time slots, creating calendar events, and sending confirmation emails.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "string",
+        "interviewer": "string",
+        "date_time": "string",
+        "duration_minutes": "number",
+        "meeting_link": "string",
+        "calendar_event_id": "string",
+        "status": "string"
+      }
+    ],
+    "proposed_slots": [
+      {
+        "date": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "available": "boolean"
+      }
+    ],
+    "emails_sent": [
+      {
+        "recipient": "string",
+        "type": "string",
+        "status": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "sample string",
+        "interviewer": "sample string",
+        "date_time": "sample string",
+        "duration_minutes": 0,
+        "meeting_link": "sample string",
+        "calendar_event_id": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "proposed_slots": [
+      {
+        "date": "sample string",
+        "start_time": "sample string",
+        "end_time": "sample string",
+        "available": false
+      }
+    ],
+    "emails_sent": [
+      {
+        "recipient": "sample string",
+        "type": "sample string",
+        "status": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}
